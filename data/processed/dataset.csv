@@ -1,0 +1,701 @@
+student_id,nom_etudiant,entreprise,sujet_stage,date_debut,duree_jours,label,sujet_clean,longueur_sujet
+1000,Alexandre Traore,Moulin,Développement d'une application web en React,2025-07-21,85,REFUSE,développement dune application web en react,43
+1001,Bernard Labbé,Maury S.A.R.L.,Stage,2025-05-08,57,VALIDE,stage,5
+1002,Benjamin Carpentier,Bodin Marion SA,Analyse de données avec Python,2025-11-29,133,REFUSE,analyse de données avec python,30
+1003,Victor du Vasseur,Pruvost,Marketing digital,2025-08-12,34,EN_ATTENTE,marketing digital,17
+1004,Édouard Rocher,Leblanc,Développement d'une application web en React,2025-08-11,175,EN_ATTENTE,développement dune application web en react,43
+1005,Franck Ledoux,Henry,Optimisation de la base de données MySQL,2025-06-01,74,REFUSE,optimisation de la base de données mysql,40
+1006,Brigitte Pelletier,Texier,Support technique,2025-08-06,168,REFUSE,support technique,17
+1007,Michel Regnier,Hoareau SA,Stage,2025-11-26,43,EN_ATTENTE,stage,5
+1008,Thomas Maurice Le Verdier,Fischer Muller SA,Analyse de données avec Python,2026-01-07,45,EN_ATTENTE,analyse de données avec python,30
+1009,William Chevalier-Rey,Gillet SARL,Stage,2025-10-19,120,REFUSE,stage,5
+1010,Corinne Lemaître,Lacroix,Optimisation de la base de données MySQL,2026-01-11,89,VALIDE,optimisation de la base de données mysql,40
+1011,Zacharie-Tristan Guérin,Joubert Chauveau S.A.,Support technique,2025-06-28,95,EN_ATTENTE,support technique,17
+1012,Monique Dupuy,Pottier Germain SA,Rien,2025-07-23,98,VALIDE,rien,4
+1013,Hugues Maréchal,François,Support technique,2025-07-16,153,VALIDE,support technique,17
+1014,Margaux-Frédérique Bègue,Delaunay,Non renseigné,2026-04-04,103,REFUSE,non renseigné,13
+1015,Claire Aubry,Hoarau Vallet S.A.S.,Optimisation de la base de données MySQL,2025-11-21,130,REFUSE,optimisation de la base de données mysql,40
+1016,Stéphane-Marcel Guillon,Étienne,Stage,2025-07-20,137,EN_ATTENTE,stage,5
+1017,Pierre Teixeira,Faivre SA,Rien,2026-03-26,161,EN_ATTENTE,rien,4
+1018,Denis Techer,Bazin Briand S.A.S.,Rien,2025-05-20,108,VALIDE,rien,4
+1019,Monique Godard,Evrard,Stage,2025-08-01,95,VALIDE,stage,5
+1020,Adrienne Bazin-Mace,Normand S.A.S.,Support technique,2026-02-11,175,REFUSE,support technique,17
+1021,Tristan-Jean Marie,Gay,Mise en place d'un pipeline CI/CD,2025-06-26,157,EN_ATTENTE,mise en place dun pipeline cicd,31
+1022,Adélaïde Mace,Charrier,Optimisation de la base de données MySQL,2026-02-15,-10,EN_ATTENTE,optimisation de la base de données mysql,40
+1023,Philippe Gautier,Riou,Mise en place d'un pipeline CI/CD,2025-11-09,78,EN_ATTENTE,mise en place dun pipeline cicd,31
+1024,Élodie Brunet Le Ledoux,Gimenez Merle S.A.S.,Mise en place d'un pipeline CI/CD,2026-04-17,131,EN_ATTENTE,mise en place dun pipeline cicd,31
+1025,Théophile Breton,Moreau,Marketing digital,2025-06-08,175,REFUSE,marketing digital,17
+1026,Manon Dupuis,Guillot S.A.S.,Stage,2025-05-26,141,REFUSE,stage,5
+1027,Patrick Muller,Rodriguez Delmas S.A.R.L.,Marketing digital,2025-11-25,62,VALIDE,marketing digital,17
+1028,Gilles Evrard,Lecomte,Support technique,2026-04-21,50,VALIDE,support technique,17
+1029,Émilie Delannoy-Langlois,Leconte,Support technique,2026-01-03,67,EN_ATTENTE,support technique,17
+1030,Sabine Blondel,Mathieu,Optimisation de la base de données MySQL,2025-07-31,40,REFUSE,optimisation de la base de données mysql,40
+1031,Arthur Maillot-Lefebvre,Pruvost Vasseur SA,Mise en place d'un pipeline CI/CD,2025-05-23,150,VALIDE,mise en place dun pipeline cicd,31
+1032,Gabriel Mercier,Rémy SA,Mise en place d'un pipeline CI/CD,2025-11-11,176,EN_ATTENTE,mise en place dun pipeline cicd,31
+1033,Guillaume Laroche-Vallée,Gimenez Payet et Fils,Non renseigné,2026-04-24,168,VALIDE,non renseigné,13
+1034,Thérèse-Jacqueline Reynaud,Aubert,Marketing digital,2025-06-01,171,EN_ATTENTE,marketing digital,17
+1035,Vincent Perret,Briand,Rien,2025-10-02,79,REFUSE,rien,4
+1036,Anastasie Maillet,Bonnet S.A.R.L.,Stage,2026-02-02,58,EN_ATTENTE,stage,5
+1037,Catherine Menard,Aubert Regnier S.A.R.L.,Non renseigné,2025-06-19,148,EN_ATTENTE,non renseigné,13
+1038,Édith Lopes,Menard,Stage,2026-03-31,122,EN_ATTENTE,stage,5
+1039,Matthieu Dias,Girard et Fils,Analyse de données avec Python,2025-11-21,132,VALIDE,analyse de données avec python,30
+1040,Benjamin Chrétien,Brun Cordier S.A.R.L.,Développement d'une application web en React,2025-10-29,38,EN_ATTENTE,développement dune application web en react,43
+1041,Luc de Gaillard,Bernard,Stage,2025-09-24,120,EN_ATTENTE,stage,5
+1042,Michel-Guy Briand,Meyer,Stage,2025-07-08,41,REFUSE,stage,5
+1043,Franck Boyer de Letellier,Boyer,Non renseigné,2025-05-15,104,REFUSE,non renseigné,13
+1044,Valentine-Camille Laporte,Boyer Grégoire SA,Marketing digital,2026-03-22,-10,REFUSE,marketing digital,17
+1045,Arthur Valentin,Parent S.A.,Non renseigné,2025-09-29,67,VALIDE,non renseigné,13
+1046,Roland Hoarau,Legendre SA,Développement d'une application web en React,2025-10-05,75,EN_ATTENTE,développement dune application web en react,43
+1047,Margaux-Josette Martins,Dupuis,Stage,2025-08-07,138,EN_ATTENTE,stage,5
+1048,Christelle Leconte,Albert,Mise en place d'un pipeline CI/CD,2025-08-26,169,EN_ATTENTE,mise en place dun pipeline cicd,31
+1049,Aimé Albert,Legrand S.A.S.,Rien,2025-07-17,91,REFUSE,rien,4
+1050,Julie de la Lévêque,Moulin SARL,Marketing digital,2025-08-14,97,REFUSE,marketing digital,17
+1051,Matthieu Devaux,Raymond,Analyse de données avec Python,2026-03-05,57,REFUSE,analyse de données avec python,30
+1052,Adrienne Le Dupré,Lucas SARL,Mise en place d'un pipeline CI/CD,2025-06-09,82,REFUSE,mise en place dun pipeline cicd,31
+1053,Robert Meyer,Carre,Analyse de données avec Python,2025-12-16,123,EN_ATTENTE,analyse de données avec python,30
+1054,Jean de la Torres,Bodin,Non renseigné,2025-11-01,163,REFUSE,non renseigné,13
+1055,André-Benjamin Couturier,Baron,Optimisation de la base de données MySQL,2025-05-13,68,EN_ATTENTE,optimisation de la base de données mysql,40
+1056,Jacques Pires,Diaz Charles S.A.,Marketing digital,2026-02-07,89,EN_ATTENTE,marketing digital,17
+1057,Pénélope Guilbert,Marie SA,Développement d'une application web en React,2026-04-03,176,EN_ATTENTE,développement dune application web en react,43
+1058,Richard Da Silva,Guillon,Non renseigné,2025-11-26,50,VALIDE,non renseigné,13
+1059,Martin Rodriguez,Le Gall SARL,Stage,2026-04-10,180,REFUSE,stage,5
+1060,Joseph Lacroix,Martineau Henry SARL,Mise en place d'un pipeline CI/CD,2026-02-22,139,EN_ATTENTE,mise en place dun pipeline cicd,31
+1061,Odette Legendre-Bouvet,Gomez Goncalves S.A.,Marketing digital,2026-04-03,74,EN_ATTENTE,marketing digital,17
+1062,Alexandrie Colin,Bouchet,Développement d'une application web en React,2026-03-03,118,EN_ATTENTE,développement dune application web en react,43
+1063,Grégoire Leroux-Boutin,Weber SA,Rien,2026-03-25,49,REFUSE,rien,4
+1064,Geneviève Bourgeois,Marty,Marketing digital,2025-08-22,150,REFUSE,marketing digital,17
+1065,Frédéric Laurent-Delmas,Alexandre Boulanger SARL,Analyse de données avec Python,2026-03-27,164,REFUSE,analyse de données avec python,30
+1066,Guillaume Marty,Potier,Mise en place d'un pipeline CI/CD,2026-03-19,81,VALIDE,mise en place dun pipeline cicd,31
+1067,Margot Leroy-Ferreira,Colin,Optimisation de la base de données MySQL,2025-12-07,141,VALIDE,optimisation de la base de données mysql,40
+1068,Alfred-Bernard Godard,Barre,Rien,2026-02-02,147,EN_ATTENTE,rien,4
+1069,Renée Seguin,Collin S.A.S.,Marketing digital,2025-07-08,172,REFUSE,marketing digital,17
+1070,Alphonse-Martin Martin,Marchal Perret SA,Marketing digital,2026-01-08,176,REFUSE,marketing digital,17
+1071,Margaux Dupré,Fouquet SARL,Optimisation de la base de données MySQL,2025-11-08,57,REFUSE,optimisation de la base de données mysql,40
+1072,Xavier Lejeune Le Antoine,Lenoir,Mise en place d'un pipeline CI/CD,2025-06-14,35,REFUSE,mise en place dun pipeline cicd,31
+1073,Marc du Labbé,Chauvet Colas SARL,Analyse de données avec Python,2025-09-30,135,REFUSE,analyse de données avec python,30
+1074,Adélaïde Bailly-Renault,Perret Delorme S.A.S.,Développement d'une application web en React,2026-01-05,35,VALIDE,développement dune application web en react,43
+1075,Suzanne Pichon,Parent,Support technique,2025-07-17,43,VALIDE,support technique,17
+1076,Thérèse de la Delmas,Jacquet S.A.S.,Développement d'une application web en React,2026-01-08,163,EN_ATTENTE,développement dune application web en react,43
+1077,Margaret Morin de la Maillet,Jean,Optimisation de la base de données MySQL,2026-03-05,180,REFUSE,optimisation de la base de données mysql,40
+1078,David de Lambert,Ollivier Bourdon SA,Mise en place d'un pipeline CI/CD,2025-10-19,40,REFUSE,mise en place dun pipeline cicd,31
+1079,Élise Wagner,Costa,Développement d'une application web en React,2025-09-28,64,REFUSE,développement dune application web en react,43
+1080,David Bègue-Lagarde,Hamel SA,Développement d'une application web en React,2026-02-22,42,REFUSE,développement dune application web en react,43
+1081,Geneviève Schmitt,Girard,Mise en place d'un pipeline CI/CD,2025-11-28,67,REFUSE,mise en place dun pipeline cicd,31
+1082,Charles Pineau-Lucas,Martineau,Mise en place d'un pipeline CI/CD,2025-11-18,59,VALIDE,mise en place dun pipeline cicd,31
+1083,Margaud Faivre-Pichon,Lévy,Support technique,2025-10-16,135,REFUSE,support technique,17
+1084,Noël Lebreton,Hamel,Mise en place d'un pipeline CI/CD,2025-07-31,-10,EN_ATTENTE,mise en place dun pipeline cicd,31
+1085,Raymond-Patrick Toussaint,Paris Besnard SA,Marketing digital,2026-01-28,35,VALIDE,marketing digital,17
+1086,Georges Maillard Le Julien,Dos Santos S.A.,Développement d'une application web en React,2025-07-24,96,REFUSE,développement dune application web en react,43
+1087,Colette Munoz,Andre Legros S.A.R.L.,Mise en place d'un pipeline CI/CD,2025-09-01,160,EN_ATTENTE,mise en place dun pipeline cicd,31
+1088,Suzanne Legros-Bonnet,De Oliveira Perrier S.A.S.,Stage,2026-01-21,35,EN_ATTENTE,stage,5
+1089,Sébastien Gillet,Robert,Stage,2025-09-09,47,VALIDE,stage,5
+1090,Léon Humbert de la Coulon,Maillard Nguyen S.A.R.L.,Support technique,2025-05-07,145,VALIDE,support technique,17
+1091,Maggie Laroche,Ramos,Mise en place d'un pipeline CI/CD,2025-06-29,60,VALIDE,mise en place dun pipeline cicd,31
+1092,Charlotte Loiseau,Carlier S.A.S.,Stage,2025-12-01,125,REFUSE,stage,5
+1093,Augustin Weiss,Dufour,Rien,2026-03-28,92,VALIDE,rien,4
+1094,Édith Girard,Gillet,Mise en place d'un pipeline CI/CD,2025-08-31,129,REFUSE,mise en place dun pipeline cicd,31
+1095,Michel Le Marques,Lopes,Support technique,2026-02-12,68,REFUSE,support technique,17
+1096,Jeannine Faure,Moreau,Mise en place d'un pipeline CI/CD,2026-02-10,156,VALIDE,mise en place dun pipeline cicd,31
+1097,Anastasie Marty-Hubert,Valette et Fils,Non renseigné,2025-05-11,162,VALIDE,non renseigné,13
+1098,Gérard Bourgeois,Loiseau S.A.,Mise en place d'un pipeline CI/CD,2025-07-27,32,VALIDE,mise en place dun pipeline cicd,31
+1099,Noël Laroche,Thibault S.A.,Marketing digital,2025-10-23,150,VALIDE,marketing digital,17
+1100,Julien-Émile Seguin,Merle S.A.,Mise en place d'un pipeline CI/CD,2025-08-24,159,REFUSE,mise en place dun pipeline cicd,31
+1101,Stéphane Michel,Bruneau,Rien,2026-01-14,30,REFUSE,rien,4
+1102,Nicole Auger,Sanchez Allain et Fils,Analyse de données avec Python,2026-03-14,104,EN_ATTENTE,analyse de données avec python,30
+1103,Bernard Grenier-Leleu,Pottier,Analyse de données avec Python,2025-12-15,58,EN_ATTENTE,analyse de données avec python,30
+1104,Roland Dupont,Rossi,Marketing digital,2025-10-09,82,VALIDE,marketing digital,17
+1105,Antoinette Guillou,Richard,Optimisation de la base de données MySQL,2026-03-21,99,REFUSE,optimisation de la base de données mysql,40
+1106,Victoire Gautier,Étienne,Rien,2025-12-28,117,REFUSE,rien,4
+1107,Colette Gay,Peron Barbe et Fils,Rien,2025-08-08,172,EN_ATTENTE,rien,4
+1108,Valérie Turpin du Foucher,Breton,Analyse de données avec Python,2026-03-22,97,VALIDE,analyse de données avec python,30
+1109,Benjamin Lopes-Lebreton,Hamel Barthelemy S.A.S.,Optimisation de la base de données MySQL,2025-12-19,158,VALIDE,optimisation de la base de données mysql,40
+1110,Maggie Leroy,Germain,Rien,2025-07-05,68,REFUSE,rien,4
+1111,Frédérique Monnier,Leblanc,Marketing digital,2025-08-12,111,REFUSE,marketing digital,17
+1112,Laure Berthelot de Blondel,Clément Guillot et Fils,Marketing digital,2025-09-30,100,VALIDE,marketing digital,17
+1113,Isabelle Blot,Imbert,Non renseigné,2026-01-27,-10,VALIDE,non renseigné,13
+1114,Sophie Durand,Cousin S.A.,Support technique,2025-09-30,117,VALIDE,support technique,17
+1115,Honoré Dupré-Blin,Reynaud,Stage,2025-11-26,116,VALIDE,stage,5
+1116,Marie du Vallet,Benard,Marketing digital,2026-01-23,31,EN_ATTENTE,marketing digital,17
+1117,Laetitia Schneider,Grondin,Non renseigné,2025-06-11,52,VALIDE,non renseigné,13
+1118,Hugues de Bernier,Olivier Fabre et Fils,Développement d'une application web en React,2025-10-31,80,REFUSE,développement dune application web en react,43
+1119,Théodore-Rémy Godard,Roussel,Analyse de données avec Python,2026-03-15,113,VALIDE,analyse de données avec python,30
+1120,William de la Alves,Hernandez Garcia et Fils,Rien,2025-11-19,154,EN_ATTENTE,rien,4
+1121,Guillaume Lambert,Lenoir SARL,Stage,2026-01-21,107,REFUSE,stage,5
+1122,Timothée Chrétien,Henry,Optimisation de la base de données MySQL,2026-03-30,163,VALIDE,optimisation de la base de données mysql,40
+1123,Sébastien Jacquet,Voisin,Optimisation de la base de données MySQL,2025-10-14,97,REFUSE,optimisation de la base de données mysql,40
+1124,Éléonore Roux,Martel,Optimisation de la base de données MySQL,2025-06-09,73,REFUSE,optimisation de la base de données mysql,40
+1125,Luc Marin,Verdier et Fils,Analyse de données avec Python,2026-01-17,75,VALIDE,analyse de données avec python,30
+1126,Denis Gérard,Clément,Développement d'une application web en React,2025-07-31,156,VALIDE,développement dune application web en react,43
+1127,Roger Salmon,Seguin,Stage,2025-12-13,31,REFUSE,stage,5
+1128,Hélène Diallo du Lebreton,Léger,Développement d'une application web en React,2026-03-26,118,VALIDE,développement dune application web en react,43
+1129,Pénélope-Manon Colas,Bourdon et Fils,Support technique,2025-06-03,114,EN_ATTENTE,support technique,17
+1130,Thomas de la Aubry,Barbier S.A.,Rien,2025-07-02,109,VALIDE,rien,4
+1131,Astrid Barbier-Bernard,Lebreton,Support technique,2026-01-18,98,EN_ATTENTE,support technique,17
+1132,Sylvie Klein de Grondin,Munoz,Marketing digital,2025-08-13,154,VALIDE,marketing digital,17
+1133,Arnaude Torres,Aubry Toussaint S.A.S.,Non renseigné,2026-01-07,41,VALIDE,non renseigné,13
+1134,Marcel de Devaux,Jourdan Gérard SARL,Non renseigné,2026-03-13,120,VALIDE,non renseigné,13
+1135,Auguste Lopez,Le Gall Valentin et Fils,Développement d'une application web en React,2026-03-12,97,EN_ATTENTE,développement dune application web en react,43
+1136,Louise-Sabine Denis,Lagarde,Mise en place d'un pipeline CI/CD,2025-08-22,72,REFUSE,mise en place dun pipeline cicd,31
+1137,Laetitia Charrier,Navarro,Mise en place d'un pipeline CI/CD,2025-05-27,116,EN_ATTENTE,mise en place dun pipeline cicd,31
+1138,Alice Lesage Le Texier,Michel,Marketing digital,2025-05-31,179,REFUSE,marketing digital,17
+1139,Yves Bruneau-Coste,Salmon et Fils,Développement d'une application web en React,2026-03-11,46,EN_ATTENTE,développement dune application web en react,43
+1140,Sébastien-Alphonse Ledoux,Lelièvre Paul et Fils,Optimisation de la base de données MySQL,2025-10-14,98,REFUSE,optimisation de la base de données mysql,40
+1141,Éric-Stéphane Nguyen,Robin,Analyse de données avec Python,2025-10-25,-10,EN_ATTENTE,analyse de données avec python,30
+1142,Odette Le Roux,Leconte,Support technique,2025-06-05,77,VALIDE,support technique,17
+1143,Jacques Bouchet,Hervé,Développement d'une application web en React,2026-01-08,68,EN_ATTENTE,développement dune application web en react,43
+1144,Alex De Sousa,Gomes SARL,Rien,2025-08-29,177,REFUSE,rien,4
+1145,Luc Buisson,Descamps S.A.S.,Rien,2025-10-22,137,VALIDE,rien,4
+1146,Anastasie Roche,Loiseau,Support technique,2026-02-13,118,REFUSE,support technique,17
+1147,Simone Samson,Martins SARL,Rien,2025-11-25,151,EN_ATTENTE,rien,4
+1148,Guy Navarro,Rivière,Analyse de données avec Python,2025-05-07,45,REFUSE,analyse de données avec python,30
+1149,Isabelle Lacombe de la Langlois,Courtois S.A.R.L.,Analyse de données avec Python,2025-06-01,75,EN_ATTENTE,analyse de données avec python,30
+1150,Bertrand Pinto-Lemaire,Didier Auger SARL,Analyse de données avec Python,2025-11-09,52,REFUSE,analyse de données avec python,30
+1151,Marc-Olivier Georges,Pineau Courtois S.A.,Développement d'une application web en React,2025-09-21,48,VALIDE,développement dune application web en react,43
+1152,Théophile de la Muller,Leleu,Développement d'une application web en React,2026-02-26,145,EN_ATTENTE,développement dune application web en react,43
+1153,Marianne Guillou,Bernard,Non renseigné,2025-08-13,-10,REFUSE,non renseigné,13
+1154,Théodore Delorme du Gérard,Tanguy,Analyse de données avec Python,2025-10-31,168,VALIDE,analyse de données avec python,30
+1155,Margaret Courtois,Pineau,Marketing digital,2026-04-23,147,EN_ATTENTE,marketing digital,17
+1156,Élisabeth Rocher,Masse Jacob S.A.,Marketing digital,2026-03-24,163,VALIDE,marketing digital,17
+1157,Amélie Prévost,Munoz,Optimisation de la base de données MySQL,2026-04-15,50,REFUSE,optimisation de la base de données mysql,40
+1158,Nathalie Dupré,Costa Da Silva S.A.,Support technique,2025-11-07,162,REFUSE,support technique,17
+1159,Margot-Capucine Besnard,Laine S.A.R.L.,Non renseigné,2025-05-01,152,REFUSE,non renseigné,13
+1160,Lucas Bègue,Sanchez Lelièvre SARL,Analyse de données avec Python,2025-09-04,56,EN_ATTENTE,analyse de données avec python,30
+1161,Nicole Delahaye de Boulanger,Prévost,Optimisation de la base de données MySQL,2025-12-25,55,VALIDE,optimisation de la base de données mysql,40
+1162,Alex Maurice,Huet et Fils,Marketing digital,2026-01-16,169,EN_ATTENTE,marketing digital,17
+1163,Gabriel Letellier de Gay,Samson et Fils,Support technique,2026-01-24,64,VALIDE,support technique,17
+1164,Matthieu Brun,Leroy,Rien,2025-05-13,175,VALIDE,rien,4
+1165,Andrée Cousin,Besson,Optimisation de la base de données MySQL,2025-10-10,98,REFUSE,optimisation de la base de données mysql,40
+1166,Gérard Laporte,Moreno,Stage,2026-01-15,169,REFUSE,stage,5
+1167,Émile Roger,Bourdon S.A.R.L.,Optimisation de la base de données MySQL,2025-12-22,135,VALIDE,optimisation de la base de données mysql,40
+1168,Paul Guillon-Meunier,Pinto Diaz SARL,Non renseigné,2025-10-21,73,VALIDE,non renseigné,13
+1169,Xavier-Aimé Turpin,Labbé,Marketing digital,2025-11-24,148,EN_ATTENTE,marketing digital,17
+1170,Auguste Pichon,Coste,Rien,2025-08-20,-10,REFUSE,rien,4
+1171,Jeannine Pineau,Philippe,Développement d'une application web en React,2025-09-22,92,REFUSE,développement dune application web en react,43
+1172,Catherine Gomez,Masse,Non renseigné,2025-09-12,95,EN_ATTENTE,non renseigné,13
+1173,Lucie-Lucie Simon,Paris,Stage,2025-04-29,132,EN_ATTENTE,stage,5
+1174,Anaïs-Zoé Renault,Seguin Benard S.A.,Analyse de données avec Python,2025-12-29,86,EN_ATTENTE,analyse de données avec python,30
+1175,Thierry Le Potier,Techer Pereira et Fils,Développement d'une application web en React,2026-01-02,131,REFUSE,développement dune application web en react,43
+1176,Honoré Besnard,Delorme SARL,Mise en place d'un pipeline CI/CD,2026-02-04,116,EN_ATTENTE,mise en place dun pipeline cicd,31
+1177,Benjamin Collet,Letellier,Analyse de données avec Python,2025-10-04,143,EN_ATTENTE,analyse de données avec python,30
+1178,Eugène Payet,Laporte,Optimisation de la base de données MySQL,2025-11-06,137,VALIDE,optimisation de la base de données mysql,40
+1179,Émile-Gilbert Leduc,Letellier,Support technique,2026-03-30,52,VALIDE,support technique,17
+1180,Céline Bigot,Blanchard S.A.,Rien,2026-03-26,76,VALIDE,rien,4
+1181,Mathilde Robin,Garcia,Mise en place d'un pipeline CI/CD,2025-08-06,119,VALIDE,mise en place dun pipeline cicd,31
+1182,Chantal De Sousa-Tessier,Mary,Non renseigné,2025-09-20,59,EN_ATTENTE,non renseigné,13
+1183,Catherine Parent,Georges Laurent S.A.S.,Analyse de données avec Python,2026-04-04,82,EN_ATTENTE,analyse de données avec python,30
+1184,Marguerite Bourdon-Louis,Bousquet S.A.R.L.,Non renseigné,2026-04-14,148,VALIDE,non renseigné,13
+1185,Victor Lejeune de Joly,Morel SARL,Stage,2025-11-03,93,REFUSE,stage,5
+1186,Benoît Huet,Chevallier De Sousa SARL,Marketing digital,2026-01-11,175,VALIDE,marketing digital,17
+1187,Paulette Coste-Bernier,Legros Bègue SA,Support technique,2026-03-15,55,EN_ATTENTE,support technique,17
+1188,Odette Guyot,Blot SARL,Stage,2025-07-19,51,VALIDE,stage,5
+1189,Simone Huet,Perrin,Mise en place d'un pipeline CI/CD,2026-01-17,-10,VALIDE,mise en place dun pipeline cicd,31
+1190,Martine Bonnet,Baron,Analyse de données avec Python,2025-07-08,158,REFUSE,analyse de données avec python,30
+1191,Michel Robin,Clerc Riou S.A.S.,Rien,2025-05-04,59,VALIDE,rien,4
+1192,Jacques Berger,Moreno Leclerc SA,Rien,2026-03-14,146,VALIDE,rien,4
+1193,Françoise Coste-Fabre,Boulanger Becker S.A.,Non renseigné,2026-02-26,104,REFUSE,non renseigné,13
+1194,Adélaïde Baron de la Dumont,Roger,Stage,2025-06-07,-10,EN_ATTENTE,stage,5
+1195,Christophe Garcia,Gomez,Rien,2025-12-10,127,EN_ATTENTE,rien,4
+1196,Agnès Roger,Roux,Optimisation de la base de données MySQL,2025-06-14,64,VALIDE,optimisation de la base de données mysql,40
+1197,Céline Vallet,Ollivier S.A.R.L.,Support technique,2026-02-22,171,REFUSE,support technique,17
+1198,Catherine Sauvage,Bonneau Bertrand et Fils,Mise en place d'un pipeline CI/CD,2026-02-24,143,REFUSE,mise en place dun pipeline cicd,31
+1199,Madeleine du Weiss,Bonnet S.A.R.L.,Rien,2026-03-21,54,VALIDE,rien,4
+1200,Pénélope Torres,Marin et Fils,Stage,2026-04-14,-10,VALIDE,stage,5
+1201,Arnaude Faure,Raynaud,Mise en place d'un pipeline CI/CD,2025-06-22,47,REFUSE,mise en place dun pipeline cicd,31
+1202,Christophe Paris,Weber,Mise en place d'un pipeline CI/CD,2025-12-14,161,EN_ATTENTE,mise en place dun pipeline cicd,31
+1203,Lucie du Bodin,Perrin,Rien,2026-02-28,88,REFUSE,rien,4
+1204,Victor Gilles,Perret Sauvage S.A.,Support technique,2025-10-03,37,VALIDE,support technique,17
+1205,Susanne Alexandre,Chauveau,Mise en place d'un pipeline CI/CD,2025-06-01,30,EN_ATTENTE,mise en place dun pipeline cicd,31
+1206,Pénélope Bouvier,Besson,Non renseigné,2025-06-24,77,EN_ATTENTE,non renseigné,13
+1207,Antoinette Robin,Morin S.A.R.L.,Marketing digital,2025-06-02,99,EN_ATTENTE,marketing digital,17
+1208,Christelle Berthelot,Coste S.A.S.,Mise en place d'un pipeline CI/CD,2025-11-30,123,EN_ATTENTE,mise en place dun pipeline cicd,31
+1209,Chantal Bouchet,Chartier,Support technique,2026-04-26,69,REFUSE,support technique,17
+1210,Anastasie Hervé,Benard,Optimisation de la base de données MySQL,2025-06-05,62,EN_ATTENTE,optimisation de la base de données mysql,40
+1211,Claude-Frédérique Meyer,Hubert,Analyse de données avec Python,2026-03-21,85,VALIDE,analyse de données avec python,30
+1212,Jérôme Berthelot,Noël,Rien,2026-02-16,-10,REFUSE,rien,4
+1213,Sébastien-Frédéric Gilbert,Raynaud et Fils,Support technique,2026-03-14,171,EN_ATTENTE,support technique,17
+1214,Alexandre-Éric Maillard,Maillot,Optimisation de la base de données MySQL,2025-09-09,85,VALIDE,optimisation de la base de données mysql,40
+1215,Éric Meunier,Muller,Stage,2025-06-20,153,EN_ATTENTE,stage,5
+1216,Benjamin Letellier,Mallet Humbert S.A.R.L.,Optimisation de la base de données MySQL,2025-09-05,163,VALIDE,optimisation de la base de données mysql,40
+1217,Julien Langlois,Diallo,Optimisation de la base de données MySQL,2026-04-26,68,EN_ATTENTE,optimisation de la base de données mysql,40
+1218,Aurélie-Anastasie Meyer,Faivre Maurice SA,Rien,2026-01-12,139,REFUSE,rien,4
+1219,Grégoire Pichon,Vallée,Marketing digital,2025-12-17,143,EN_ATTENTE,marketing digital,17
+1220,Patricia Maillard,Faivre Blanchet SA,Rien,2025-09-07,158,EN_ATTENTE,rien,4
+1221,Cécile Jacquet,Laine,Support technique,2026-01-10,131,VALIDE,support technique,17
+1222,Alphonse Vasseur du Joseph,Robert S.A.,Développement d'une application web en React,2025-08-21,151,VALIDE,développement dune application web en react,43
+1223,Daniel Le Charpentier,Mathieu,Développement d'une application web en React,2025-04-29,33,VALIDE,développement dune application web en react,43
+1224,Philippine Roger,Gillet Rossi et Fils,Analyse de données avec Python,2025-07-24,169,VALIDE,analyse de données avec python,30
+1225,Marthe de Chauvin,Nguyen SA,Mise en place d'un pipeline CI/CD,2025-10-21,114,EN_ATTENTE,mise en place dun pipeline cicd,31
+1226,Hugues Bruneau,Baudry,Stage,2025-09-30,57,REFUSE,stage,5
+1227,Luce Noël,Lefebvre,Non renseigné,2025-08-30,178,EN_ATTENTE,non renseigné,13
+1228,Thierry Jacques,Blanc,Mise en place d'un pipeline CI/CD,2025-10-12,60,VALIDE,mise en place dun pipeline cicd,31
+1229,Gérard Nguyen,Hardy,Stage,2025-05-26,-10,EN_ATTENTE,stage,5
+1230,Marcelle Vallet,Louis,Mise en place d'un pipeline CI/CD,2025-09-02,170,VALIDE,mise en place dun pipeline cicd,31
+1231,Auguste Gros,Laporte S.A.S.,Développement d'une application web en React,2025-07-10,55,EN_ATTENTE,développement dune application web en react,43
+1232,Marine Petitjean,Huet Henry S.A.,Marketing digital,2025-08-03,159,REFUSE,marketing digital,17
+1233,Emmanuel de la Samson,Schmitt et Fils,Rien,2025-11-03,119,REFUSE,rien,4
+1234,Sophie Bazin,Techer,Stage,2025-08-26,150,REFUSE,stage,5
+1235,Matthieu Mercier,Pichon,Optimisation de la base de données MySQL,2025-12-27,125,VALIDE,optimisation de la base de données mysql,40
+1236,Guillaume Maury de Benard,Ruiz S.A.R.L.,Mise en place d'un pipeline CI/CD,2025-10-18,129,EN_ATTENTE,mise en place dun pipeline cicd,31
+1237,Antoine Tessier,Garnier,Marketing digital,2026-01-01,61,VALIDE,marketing digital,17
+1238,Thibault Valentin,Pinto,Support technique,2025-12-07,79,EN_ATTENTE,support technique,17
+1239,Alice Lebreton-Masse,Lebrun Texier S.A.R.L.,Optimisation de la base de données MySQL,2025-11-06,48,REFUSE,optimisation de la base de données mysql,40
+1240,Antoine Lebreton,Le Goff et Fils,Développement d'une application web en React,2025-05-28,55,REFUSE,développement dune application web en react,43
+1241,Diane de Hoarau,Navarro,Marketing digital,2025-11-15,173,EN_ATTENTE,marketing digital,17
+1242,Constance Le Guichard,Chevallier,Mise en place d'un pipeline CI/CD,2025-10-01,-10,EN_ATTENTE,mise en place dun pipeline cicd,31
+1243,Anastasie Lefort,François,Marketing digital,2025-09-01,139,REFUSE,marketing digital,17
+1244,Roger Potier,Jacquet,Mise en place d'un pipeline CI/CD,2025-08-01,147,EN_ATTENTE,mise en place dun pipeline cicd,31
+1245,Clémence Le Roux de Guillon,Marty Ruiz et Fils,Stage,2026-01-22,79,VALIDE,stage,5
+1246,Christelle Valentin,Ruiz S.A.S.,Non renseigné,2025-09-19,137,VALIDE,non renseigné,13
+1247,Charlotte Leconte,Imbert et Fils,Marketing digital,2025-10-07,171,EN_ATTENTE,marketing digital,17
+1248,Maryse de Étienne,Arnaud,Support technique,2025-07-18,82,EN_ATTENTE,support technique,17
+1249,Véronique Olivier,Dos Santos Meyer SA,Analyse de données avec Python,2025-08-18,122,VALIDE,analyse de données avec python,30
+1250,Philippe Pires,Peltier SARL,Optimisation de la base de données MySQL,2026-04-01,121,VALIDE,optimisation de la base de données mysql,40
+1251,Christelle Godard du Brunet,Arnaud Jacquot S.A.S.,Support technique,2026-03-06,47,EN_ATTENTE,support technique,17
+1252,Matthieu Bertrand,Marchal,Analyse de données avec Python,2026-01-13,87,VALIDE,analyse de données avec python,30
+1253,Matthieu Bourdon-Jacquet,Rey,Stage,2025-11-19,134,EN_ATTENTE,stage,5
+1254,Honoré Lelièvre-Leclercq,Potier,Analyse de données avec Python,2025-12-03,148,VALIDE,analyse de données avec python,30
+1255,Susan Lecoq,Merle,Analyse de données avec Python,2025-09-21,158,EN_ATTENTE,analyse de données avec python,30
+1256,Paulette de la Bourgeois,Deschamps Roux et Fils,Non renseigné,2025-10-29,180,EN_ATTENTE,non renseigné,13
+1257,Caroline Mendès,Jacquet SA,Mise en place d'un pipeline CI/CD,2026-02-16,41,REFUSE,mise en place dun pipeline cicd,31
+1258,Grégoire Lebreton,Nguyen Robin S.A.,Développement d'une application web en React,2026-03-09,-10,EN_ATTENTE,développement dune application web en react,43
+1259,Marine Michel,Vincent,Marketing digital,2025-09-26,173,REFUSE,marketing digital,17
+1260,Michelle de la Collin,Besson S.A.,Optimisation de la base de données MySQL,2025-05-06,161,VALIDE,optimisation de la base de données mysql,40
+1261,Capucine Delannoy,Rodrigues,Non renseigné,2025-06-18,102,EN_ATTENTE,non renseigné,13
+1262,Guy Georges,Thierry Munoz S.A.R.L.,Analyse de données avec Python,2025-10-17,110,REFUSE,analyse de données avec python,30
+1263,Adèle Chevalier de Boucher,Gérard Lévy et Fils,Support technique,2025-12-18,72,EN_ATTENTE,support technique,17
+1264,Pauline de Diallo,Gomez,Support technique,2025-08-20,95,REFUSE,support technique,17
+1265,André Dupuis,Riou,Non renseigné,2026-02-28,65,VALIDE,non renseigné,13
+1266,Suzanne Andre de Didier,Lefort S.A.S.,Optimisation de la base de données MySQL,2025-12-05,169,VALIDE,optimisation de la base de données mysql,40
+1267,David Klein-Gilbert,Bonneau SARL,Support technique,2025-07-28,-10,EN_ATTENTE,support technique,17
+1268,Patricia-Éléonore Chartier,Hardy SARL,Développement d'une application web en React,2025-05-22,78,EN_ATTENTE,développement dune application web en react,43
+1269,Claude de Perrier,Bertrand,Stage,2025-12-28,-10,REFUSE,stage,5
+1270,Michelle Fleury,Hamon SA,Support technique,2025-09-06,136,EN_ATTENTE,support technique,17
+1271,Vincent Techer-Duval,Lucas,Stage,2025-05-13,49,EN_ATTENTE,stage,5
+1272,Maggie Weiss,Merle Pottier S.A.R.L.,Support technique,2026-01-21,63,EN_ATTENTE,support technique,17
+1273,Édith Dufour,Auger S.A.R.L.,Support technique,2025-05-10,133,VALIDE,support technique,17
+1274,Eugène Bertrand de la Dupont,Ruiz,Mise en place d'un pipeline CI/CD,2025-11-12,82,REFUSE,mise en place dun pipeline cicd,31
+1275,Thérèse Fleury,Chrétien et Fils,Rien,2025-07-09,107,REFUSE,rien,4
+1276,Joseph Valette de Bègue,Maillard,Mise en place d'un pipeline CI/CD,2025-06-13,76,REFUSE,mise en place dun pipeline cicd,31
+1277,Renée Alexandre,Collin,Optimisation de la base de données MySQL,2025-09-04,46,VALIDE,optimisation de la base de données mysql,40
+1278,Paul Jacquot,Tessier,Rien,2026-04-19,43,REFUSE,rien,4
+1279,Juliette de Petitjean,Chevalier,Marketing digital,2025-10-10,139,VALIDE,marketing digital,17
+1280,Édith Morvan Le Lebrun,Chevalier SARL,Optimisation de la base de données MySQL,2026-01-07,68,REFUSE,optimisation de la base de données mysql,40
+1281,Honoré Cohen du Brun,Marty,Marketing digital,2025-10-16,162,REFUSE,marketing digital,17
+1282,Joseph Bonneau,Paris,Développement d'une application web en React,2025-12-30,138,EN_ATTENTE,développement dune application web en react,43
+1283,Auguste Leconte,Marchal,Mise en place d'un pipeline CI/CD,2025-11-11,135,EN_ATTENTE,mise en place dun pipeline cicd,31
+1284,Alexandre Meunier,Fontaine,Support technique,2025-06-14,112,VALIDE,support technique,17
+1285,Georges Merle,Étienne,Optimisation de la base de données MySQL,2025-09-21,60,REFUSE,optimisation de la base de données mysql,40
+1286,Alexandria-Colette Potier,Lemaître,Support technique,2025-09-17,47,EN_ATTENTE,support technique,17
+1287,Astrid Baudry,Laporte Poulain S.A.R.L.,Analyse de données avec Python,2025-08-26,158,EN_ATTENTE,analyse de données avec python,30
+1288,Gérard-Bertrand Michel,Didier Paul S.A.R.L.,Support technique,2026-04-15,156,VALIDE,support technique,17
+1289,Célina Charles-Becker,Fischer,Développement d'une application web en React,2025-10-16,161,VALIDE,développement dune application web en react,43
+1290,Thibault Le Lemonnier,Bourgeois,Rien,2025-06-12,106,VALIDE,rien,4
+1291,Auguste Sauvage,Delannoy Hebert SA,Analyse de données avec Python,2026-03-06,166,REFUSE,analyse de données avec python,30
+1292,Marie Lacombe,Dias S.A.S.,Optimisation de la base de données MySQL,2025-08-16,-10,EN_ATTENTE,optimisation de la base de données mysql,40
+1293,Édouard Mendès de la Étienne,Rivière Bourgeois S.A.,Analyse de données avec Python,2025-07-26,170,EN_ATTENTE,analyse de données avec python,30
+1294,Alexandrie Alves,Bigot,Support technique,2026-03-04,32,EN_ATTENTE,support technique,17
+1295,Christelle Raymond-Fernandez,Ruiz S.A.R.L.,Stage,2026-01-29,74,VALIDE,stage,5
+1296,Olivie Lecoq,Bruneau,Stage,2025-05-24,143,REFUSE,stage,5
+1297,Hugues Clerc,Lebreton S.A.R.L.,Analyse de données avec Python,2026-01-15,177,EN_ATTENTE,analyse de données avec python,30
+1298,Marie de la Valette,Lecoq Dumont S.A.R.L.,Stage,2025-11-07,164,REFUSE,stage,5
+1299,Charles Paul,Bailly Gaillard S.A.,Mise en place d'un pipeline CI/CD,2025-08-29,95,EN_ATTENTE,mise en place dun pipeline cicd,31
+1300,Jérôme Paul-Jacquet,Deschamps S.A.,Rien,2025-12-28,-10,VALIDE,rien,4
+1301,Laure Marchand-Toussaint,Bonneau,Stage,2025-11-19,119,VALIDE,stage,5
+1302,Philippe Clerc,Allain Blin S.A.,Développement d'une application web en React,2025-07-01,87,REFUSE,développement dune application web en react,43
+1303,Maggie Thibault de Leroy,Lambert et Fils,Analyse de données avec Python,2026-02-19,132,VALIDE,analyse de données avec python,30
+1304,Julie-Françoise Gosselin,Maurice,Marketing digital,2025-12-30,111,EN_ATTENTE,marketing digital,17
+1305,Paul Techer,Clerc,Optimisation de la base de données MySQL,2025-08-21,126,REFUSE,optimisation de la base de données mysql,40
+1306,Jacqueline Pottier,Léger,Analyse de données avec Python,2025-10-19,69,EN_ATTENTE,analyse de données avec python,30
+1307,Antoine Barbier,Legros,Stage,2025-10-31,45,EN_ATTENTE,stage,5
+1308,Emmanuelle Leblanc,Bouvier Wagner SARL,Mise en place d'un pipeline CI/CD,2026-02-05,169,VALIDE,mise en place dun pipeline cicd,31
+1309,Noémi Dumont,Buisson,Marketing digital,2025-11-30,99,VALIDE,marketing digital,17
+1310,Hugues Guillot,Rivière,Marketing digital,2025-08-07,34,REFUSE,marketing digital,17
+1311,Jeanne Blanchard,Girard SARL,Marketing digital,2025-09-22,133,REFUSE,marketing digital,17
+1312,Paulette Menard de la Millet,Aubert,Support technique,2026-02-16,64,VALIDE,support technique,17
+1313,Paul Buisson,Didier,Développement d'une application web en React,2026-04-02,174,EN_ATTENTE,développement dune application web en react,43
+1314,Paul Simon de Carlier,Guillot,Support technique,2025-07-18,45,EN_ATTENTE,support technique,17
+1315,Marthe-Anaïs Girard,Costa,Support technique,2025-12-14,88,EN_ATTENTE,support technique,17
+1316,Louise Regnier,Nicolas S.A.R.L.,Rien,2025-06-17,78,REFUSE,rien,4
+1317,Jules-Luc Poulain,Maréchal SA,Développement d'une application web en React,2025-12-03,40,VALIDE,développement dune application web en react,43
+1318,Élise Étienne-Lenoir,Legrand,Analyse de données avec Python,2025-09-23,31,VALIDE,analyse de données avec python,30
+1319,Stéphanie Le Ferrand,Rodriguez SA,Optimisation de la base de données MySQL,2025-09-25,-10,EN_ATTENTE,optimisation de la base de données mysql,40
+1320,Maggie Pascal,Faivre,Marketing digital,2025-06-21,138,REFUSE,marketing digital,17
+1321,Thibaut du Charrier,Lambert SA,Non renseigné,2025-06-18,130,VALIDE,non renseigné,13
+1322,Thérèse Paul,Gérard,Non renseigné,2025-12-17,112,VALIDE,non renseigné,13
+1323,Christine Le Raymond,Goncalves,Non renseigné,2025-09-25,95,EN_ATTENTE,non renseigné,13
+1324,Lucy Allain Le Guillou,Neveu,Stage,2025-11-30,99,VALIDE,stage,5
+1325,Noël Durand Le Rémy,Delattre S.A.S.,Mise en place d'un pipeline CI/CD,2025-08-23,36,REFUSE,mise en place dun pipeline cicd,31
+1326,Théophile Reynaud,Bègue,Analyse de données avec Python,2026-02-24,150,REFUSE,analyse de données avec python,30
+1327,Henriette-Anastasie Guillon,Picard,Rien,2025-11-15,84,REFUSE,rien,4
+1328,Monique Caron de la David,Aubert SA,Développement d'une application web en React,2025-10-14,42,EN_ATTENTE,développement dune application web en react,43
+1329,Paulette Fernandes,Blot,Optimisation de la base de données MySQL,2025-07-14,89,EN_ATTENTE,optimisation de la base de données mysql,40
+1330,Camille Becker,Guyon,Rien,2026-02-02,40,EN_ATTENTE,rien,4
+1331,Daniel Paul,Guilbert Germain et Fils,Analyse de données avec Python,2025-10-28,56,EN_ATTENTE,analyse de données avec python,30
+1332,Michelle Le Giraud,Rossi,Support technique,2025-09-05,163,VALIDE,support technique,17
+1333,Marthe Labbé-Leleu,Bourdon,Optimisation de la base de données MySQL,2025-10-31,166,EN_ATTENTE,optimisation de la base de données mysql,40
+1334,Gérard Le Pascal,Jean,Non renseigné,2026-04-26,175,EN_ATTENTE,non renseigné,13
+1335,Guy Fischer de la Blot,Prévost,Analyse de données avec Python,2025-10-29,157,EN_ATTENTE,analyse de données avec python,30
+1336,Laure Hervé,Baudry et Fils,Non renseigné,2025-11-22,-10,VALIDE,non renseigné,13
+1337,Nicole Barre,Charpentier Dupont SARL,Analyse de données avec Python,2026-01-28,138,EN_ATTENTE,analyse de données avec python,30
+1338,Jérôme Pichon,Letellier,Rien,2025-10-29,153,REFUSE,rien,4
+1339,Eugène Le Guilbert,Dos Santos,Analyse de données avec Python,2025-06-07,118,REFUSE,analyse de données avec python,30
+1340,Isabelle Berger de Laroche,Diaz Rey SA,Stage,2025-06-03,107,VALIDE,stage,5
+1341,Margot Wagner,Roussel,Support technique,2026-01-15,180,EN_ATTENTE,support technique,17
+1342,Adrien Dias,Cordier Guibert S.A.R.L.,Optimisation de la base de données MySQL,2025-10-28,177,VALIDE,optimisation de la base de données mysql,40
+1343,Guy Le Renault,Lecoq SA,Support technique,2026-01-04,174,REFUSE,support technique,17
+1344,Hortense-Alex Roger,Schmitt,Non renseigné,2026-04-23,49,VALIDE,non renseigné,13
+1345,Louis Costa,Bouvet Charpentier SA,Support technique,2025-04-29,-10,VALIDE,support technique,17
+1346,Roland Marion de Daniel,De Sousa,Marketing digital,2025-12-31,113,EN_ATTENTE,marketing digital,17
+1347,Virginie Lucas-Bodin,Maillard,Rien,2025-07-09,45,REFUSE,rien,4
+1348,Jacques Goncalves,Jourdan,Non renseigné,2025-08-03,148,EN_ATTENTE,non renseigné,13
+1349,Aimé Gallet,Collet,Optimisation de la base de données MySQL,2025-12-02,43,VALIDE,optimisation de la base de données mysql,40
+1350,Emmanuel du Launay,Fernandez,Optimisation de la base de données MySQL,2025-09-28,46,REFUSE,optimisation de la base de données mysql,40
+1351,Éric Joly,Breton,Marketing digital,2026-04-24,83,VALIDE,marketing digital,17
+1352,Adrien Bertin-Jacob,Cohen Chrétien SARL,Non renseigné,2025-09-01,48,REFUSE,non renseigné,13
+1353,Stéphane Ramos de Bertin,Jacquot,Rien,2025-07-26,88,REFUSE,rien,4
+1354,Xavier Lemaire,Le Gall,Mise en place d'un pipeline CI/CD,2025-06-27,160,VALIDE,mise en place dun pipeline cicd,31
+1355,Camille Fischer,Blot,Stage,2025-06-10,169,EN_ATTENTE,stage,5
+1356,Julien Bonneau de la Vasseur,Martel Brunet S.A.R.L.,Optimisation de la base de données MySQL,2026-02-10,156,REFUSE,optimisation de la base de données mysql,40
+1357,Michelle Legros du Boulay,Ledoux Hoarau et Fils,Non renseigné,2026-02-13,127,REFUSE,non renseigné,13
+1358,Audrey Laine du Evrard,Garnier,Mise en place d'un pipeline CI/CD,2026-04-17,157,VALIDE,mise en place dun pipeline cicd,31
+1359,Cécile-Anne Lévy,Baudry Regnier S.A.,Support technique,2025-06-28,33,REFUSE,support technique,17
+1360,Simone Ferreira,Wagner Guillon S.A.R.L.,Mise en place d'un pipeline CI/CD,2025-05-31,46,EN_ATTENTE,mise en place dun pipeline cicd,31
+1361,Sophie de De Sousa,Blanchet Legros S.A.R.L.,Analyse de données avec Python,2025-12-01,144,EN_ATTENTE,analyse de données avec python,30
+1362,Roger Pinto,Ramos,Rien,2025-05-04,66,VALIDE,rien,4
+1363,Joséphine Bernard,Delorme Legrand SA,Stage,2025-10-07,131,REFUSE,stage,5
+1364,Anouk Allard,Muller S.A.R.L.,Analyse de données avec Python,2025-05-08,151,EN_ATTENTE,analyse de données avec python,30
+1365,Lucas Arnaud de la Gosselin,Besson,Mise en place d'un pipeline CI/CD,2026-04-07,167,VALIDE,mise en place dun pipeline cicd,31
+1366,Sophie Hoareau,Faure,Support technique,2026-01-16,57,REFUSE,support technique,17
+1367,Christiane Guibert-Lévêque,Colin S.A.S.,Rien,2025-09-25,61,REFUSE,rien,4
+1368,Charlotte de la Bernard,Léger S.A.R.L.,Non renseigné,2026-01-12,37,VALIDE,non renseigné,13
+1369,Pauline Rossi-Gillet,Hoarau Jacques SARL,Analyse de données avec Python,2025-06-25,91,EN_ATTENTE,analyse de données avec python,30
+1370,Étienne-Bertrand David,Bonneau,Analyse de données avec Python,2026-02-17,55,REFUSE,analyse de données avec python,30
+1371,Georges Leclerc,Roussel S.A.S.,Optimisation de la base de données MySQL,2025-05-09,97,VALIDE,optimisation de la base de données mysql,40
+1372,Anaïs Moulin,Maréchal S.A.R.L.,Optimisation de la base de données MySQL,2025-07-26,159,REFUSE,optimisation de la base de données mysql,40
+1373,Gabrielle Faivre-Diallo,Joly S.A.S.,Optimisation de la base de données MySQL,2025-08-16,35,EN_ATTENTE,optimisation de la base de données mysql,40
+1374,Sébastien Julien-Verdier,Gomez,Rien,2025-08-21,170,REFUSE,rien,4
+1375,Vincent Dijoux,Pasquier Ribeiro SARL,Marketing digital,2025-05-19,52,REFUSE,marketing digital,17
+1376,Diane Toussaint-Potier,Berthelot,Développement d'une application web en React,2025-11-04,42,EN_ATTENTE,développement dune application web en react,43
+1377,Jérôme Weiss,Hardy,Non renseigné,2025-08-27,180,REFUSE,non renseigné,13
+1378,Odette Gérard,Mallet,Mise en place d'un pipeline CI/CD,2025-07-06,179,VALIDE,mise en place dun pipeline cicd,31
+1379,Thérèse Guillot-Jean,Neveu,Mise en place d'un pipeline CI/CD,2025-06-21,64,EN_ATTENTE,mise en place dun pipeline cicd,31
+1380,Andrée Guilbert,Delattre,Rien,2025-11-28,89,VALIDE,rien,4
+1381,Christiane du Berger,Martins,Optimisation de la base de données MySQL,2025-09-01,163,EN_ATTENTE,optimisation de la base de données mysql,40
+1382,Maurice Lemaître,Regnier et Fils,Non renseigné,2026-03-14,64,VALIDE,non renseigné,13
+1383,André Le Hoareau,Legrand S.A.,Non renseigné,2026-03-04,106,VALIDE,non renseigné,13
+1384,Gabrielle-Valentine Guillaume,Bailly,Développement d'une application web en React,2026-04-14,93,VALIDE,développement dune application web en react,43
+1385,Franck Aubert,Letellier S.A.R.L.,Développement d'une application web en React,2026-04-16,-10,VALIDE,développement dune application web en react,43
+1386,Thibaut Fischer-Martins,Dupuis,Support technique,2025-11-26,31,REFUSE,support technique,17
+1387,Lorraine Gillet,Joubert,Stage,2026-01-02,163,REFUSE,stage,5
+1388,Manon Bertin,Blanchet,Analyse de données avec Python,2026-04-03,179,VALIDE,analyse de données avec python,30
+1389,Suzanne Perrin,Samson,Non renseigné,2026-03-18,153,REFUSE,non renseigné,13
+1390,Emmanuelle Lemaître,Pasquier,Support technique,2025-05-13,177,VALIDE,support technique,17
+1391,Geneviève-Claudine Durand,Lenoir,Développement d'une application web en React,2026-04-24,144,VALIDE,développement dune application web en react,43
+1392,Patricia-Lucie Brunet,Boulanger Rolland S.A.R.L.,Support technique,2025-12-03,94,VALIDE,support technique,17
+1393,Paul Dias-Bègue,Boucher,Stage,2026-02-16,161,REFUSE,stage,5
+1394,Victoire Jacques,Peron Benard S.A.,Stage,2025-06-19,163,VALIDE,stage,5
+1395,Victoire Gonzalez-Allard,Hardy SA,Optimisation de la base de données MySQL,2026-03-17,39,EN_ATTENTE,optimisation de la base de données mysql,40
+1396,Xavier Rousseau,Pasquier S.A.,Marketing digital,2026-03-19,147,VALIDE,marketing digital,17
+1397,Arthur Neveu-Fernandes,Carpentier S.A.S.,Développement d'une application web en React,2025-10-20,69,VALIDE,développement dune application web en react,43
+1398,Anne Maurice,Delmas,Support technique,2025-11-01,101,EN_ATTENTE,support technique,17
+1399,Adrien Rossi,Richard,Marketing digital,2025-05-02,119,REFUSE,marketing digital,17
+1400,Laure Le Durand,Colin,Rien,2025-06-06,48,VALIDE,rien,4
+1401,Rémy Gérard,Olivier Legendre S.A.S.,Développement d'une application web en React,2025-08-02,160,EN_ATTENTE,développement dune application web en react,43
+1402,Juliette Chauvin,Besson S.A.R.L.,Non renseigné,2025-10-21,-10,REFUSE,non renseigné,13
+1403,Jacqueline-Hélène Ribeiro,Guibert et Fils,Mise en place d'un pipeline CI/CD,2026-02-14,32,REFUSE,mise en place dun pipeline cicd,31
+1404,Benjamin Lebon,Hoareau,Marketing digital,2025-11-26,121,REFUSE,marketing digital,17
+1405,Andrée Diaz,Boutin S.A.,Optimisation de la base de données MySQL,2025-05-28,87,VALIDE,optimisation de la base de données mysql,40
+1406,Renée Imbert,Moreno,Non renseigné,2026-03-25,58,VALIDE,non renseigné,13
+1407,Rémy Dupont,Lecomte Jacquot S.A.S.,Support technique,2025-10-27,96,REFUSE,support technique,17
+1408,Alphonse-Auguste Pottier,Devaux,Développement d'une application web en React,2025-11-30,172,REFUSE,développement dune application web en react,43
+1409,Emmanuel Gomes,Guillaume S.A.S.,Mise en place d'un pipeline CI/CD,2025-06-20,173,VALIDE,mise en place dun pipeline cicd,31
+1410,Astrid Ribeiro,Thibault Guillot S.A.S.,Rien,2026-03-16,-10,VALIDE,rien,4
+1411,Margot Jacob,Lagarde Ramos SA,Non renseigné,2025-11-06,81,EN_ATTENTE,non renseigné,13
+1412,Anastasie Perrin,Grondin,Non renseigné,2026-03-17,172,REFUSE,non renseigné,13
+1413,Jean Texier,Becker,Optimisation de la base de données MySQL,2025-08-30,37,REFUSE,optimisation de la base de données mysql,40
+1414,Timothée Maillard,Marin,Non renseigné,2025-07-23,84,VALIDE,non renseigné,13
+1415,Michelle Lesage,Bazin Mary et Fils,Optimisation de la base de données MySQL,2025-09-20,74,VALIDE,optimisation de la base de données mysql,40
+1416,Thierry Collet,Delannoy Legrand SA,Mise en place d'un pipeline CI/CD,2025-08-08,74,VALIDE,mise en place dun pipeline cicd,31
+1417,Laurent Mendès,Rousset Perrier SARL,Rien,2025-09-13,165,REFUSE,rien,4
+1418,Benjamin Thomas,Hebert,Non renseigné,2025-09-12,121,EN_ATTENTE,non renseigné,13
+1419,Bernard-Christophe Fernandez,Perret Pons S.A.S.,Mise en place d'un pipeline CI/CD,2025-11-27,76,REFUSE,mise en place dun pipeline cicd,31
+1420,Odette de Michel,Monnier S.A.S.,Rien,2025-06-01,35,VALIDE,rien,4
+1421,Marguerite Collin de Klein,Chevallier,Développement d'une application web en React,2026-02-22,59,EN_ATTENTE,développement dune application web en react,43
+1422,Roger Berger,Pottier Gillet S.A.,Mise en place d'un pipeline CI/CD,2025-06-18,104,REFUSE,mise en place dun pipeline cicd,31
+1423,Henri-Grégoire Teixeira,Andre Brun S.A.R.L.,Support technique,2025-08-11,162,EN_ATTENTE,support technique,17
+1424,Lucy Guillet,Alves SARL,Stage,2025-07-30,60,EN_ATTENTE,stage,5
+1425,Élodie Albert,Dufour SARL,Stage,2025-04-28,35,VALIDE,stage,5
+1426,Margaret Legendre,Boulanger,Stage,2025-10-13,90,REFUSE,stage,5
+1427,Philippine Gilles,Ribeiro Lebrun S.A.S.,Développement d'une application web en React,2026-01-21,160,EN_ATTENTE,développement dune application web en react,43
+1428,Olivier Le Schmitt,Julien,Marketing digital,2025-08-17,125,REFUSE,marketing digital,17
+1429,Jacqueline Germain,Guyot,Développement d'une application web en React,2026-03-09,54,REFUSE,développement dune application web en react,43
+1430,Mathilde Noël,Allain Morvan S.A.,Optimisation de la base de données MySQL,2026-01-15,87,REFUSE,optimisation de la base de données mysql,40
+1431,Alexandrie Petitjean-Pinto,Navarro Klein et Fils,Analyse de données avec Python,2025-05-22,130,VALIDE,analyse de données avec python,30
+1432,Zoé Joly,Guillot,Stage,2025-08-02,89,EN_ATTENTE,stage,5
+1433,Marcel Hoareau,Pons S.A.S.,Marketing digital,2025-10-29,80,REFUSE,marketing digital,17
+1434,Noémi-Claude Jacquot,Devaux,Support technique,2025-05-10,97,EN_ATTENTE,support technique,17
+1435,Aurélie Nicolas,Descamps Chartier SARL,Mise en place d'un pipeline CI/CD,2025-06-29,170,EN_ATTENTE,mise en place dun pipeline cicd,31
+1436,Amélie Thibault du Chrétien,Perret,Stage,2025-06-06,52,REFUSE,stage,5
+1437,Benoît Poirier,Gros Letellier S.A.S.,Mise en place d'un pipeline CI/CD,2025-11-28,42,EN_ATTENTE,mise en place dun pipeline cicd,31
+1438,Geneviève-Sophie Besson,Barthelemy,Support technique,2026-02-19,167,REFUSE,support technique,17
+1439,Camille-Clémence Barre,Guillet SA,Analyse de données avec Python,2025-08-18,144,EN_ATTENTE,analyse de données avec python,30
+1440,Aurélie Ferreira,Lévêque Langlois SARL,Rien,2025-10-19,177,REFUSE,rien,4
+1441,Raymond du Lévêque,Pereira,Non renseigné,2025-10-13,152,EN_ATTENTE,non renseigné,13
+1442,Margaud Mercier,Bertrand,Stage,2026-03-06,51,VALIDE,stage,5
+1443,Alain Le Goff,Labbé S.A.,Non renseigné,2026-04-22,-10,REFUSE,non renseigné,13
+1444,Raymond Roger-Courtois,Rémy Vaillant S.A.R.L.,Optimisation de la base de données MySQL,2025-10-22,116,REFUSE,optimisation de la base de données mysql,40
+1445,Luc Lombard-Gonzalez,Riou Descamps S.A.R.L.,Marketing digital,2025-09-26,143,EN_ATTENTE,marketing digital,17
+1446,Thibault Philippe,Allain,Rien,2025-10-09,61,EN_ATTENTE,rien,4
+1447,Adèle Fischer,Leclerc Lopes et Fils,Optimisation de la base de données MySQL,2026-03-06,45,REFUSE,optimisation de la base de données mysql,40
+1448,Sébastien Henry,Poulain Germain S.A.,Analyse de données avec Python,2025-10-20,131,REFUSE,analyse de données avec python,30
+1449,Gilles Leconte,Evrard,Développement d'une application web en React,2025-12-30,-10,REFUSE,développement dune application web en react,43
+1450,Nath Bourdon,Coste,Support technique,2025-06-09,143,VALIDE,support technique,17
+1451,Marthe Albert,Maillet Munoz SARL,Optimisation de la base de données MySQL,2026-04-17,43,EN_ATTENTE,optimisation de la base de données mysql,40
+1452,Aurélie Maillet de la Bouvier,Dupuis SARL,Mise en place d'un pipeline CI/CD,2025-06-10,107,VALIDE,mise en place dun pipeline cicd,31
+1453,Julien Lemonnier,Gros Chevallier S.A.R.L.,Analyse de données avec Python,2025-12-13,-10,VALIDE,analyse de données avec python,30
+1454,Sébastien Jacob,Lemoine,Non renseigné,2025-11-01,150,REFUSE,non renseigné,13
+1455,Diane Berthelot-Brun,Hervé,Support technique,2025-06-19,150,REFUSE,support technique,17
+1456,Hugues Lebreton,Pelletier SA,Support technique,2025-10-31,50,REFUSE,support technique,17
+1457,Étienne Jacob,Lejeune,Support technique,2026-01-16,160,VALIDE,support technique,17
+1458,Patricia Lacombe,Camus,Stage,2025-06-29,50,VALIDE,stage,5
+1459,Roland Martinez,Klein David SARL,Stage,2025-07-22,124,VALIDE,stage,5
+1460,Louise Roy-Valette,Moreno,Analyse de données avec Python,2026-02-08,77,VALIDE,analyse de données avec python,30
+1461,Dominique Marie,Royer S.A.S.,Analyse de données avec Python,2026-03-11,144,VALIDE,analyse de données avec python,30
+1462,Alice Samson,Morvan,Rien,2025-07-19,103,EN_ATTENTE,rien,4
+1463,Caroline Guyon,Léger David S.A.R.L.,Non renseigné,2025-08-06,133,REFUSE,non renseigné,13
+1464,Aurore Navarro,Diallo S.A.,Support technique,2025-07-16,154,REFUSE,support technique,17
+1465,Marine-Pénélope Gaillard,Leclerc Leclerc SA,Marketing digital,2025-12-03,45,VALIDE,marketing digital,17
+1466,Laurence Godard,Breton Fischer SARL,Marketing digital,2025-08-16,144,REFUSE,marketing digital,17
+1467,Juliette-Brigitte Dufour,Lopez,Optimisation de la base de données MySQL,2025-08-11,42,EN_ATTENTE,optimisation de la base de données mysql,40
+1468,Christophe Menard,Mendès Lebrun S.A.,Analyse de données avec Python,2026-02-15,173,EN_ATTENTE,analyse de données avec python,30
+1469,Victoire Blanchard,Techer,Analyse de données avec Python,2025-10-03,91,REFUSE,analyse de données avec python,30
+1470,Stéphanie Sanchez,Antoine S.A.S.,Support technique,2026-02-11,144,EN_ATTENTE,support technique,17
+1471,Julien-Michel Coulon,Blin,Marketing digital,2025-04-26,125,REFUSE,marketing digital,17
+1472,Michel Bousquet,Andre,Support technique,2026-03-01,174,VALIDE,support technique,17
+1473,Nicole Carpentier-Gilbert,Costa Royer SARL,Stage,2026-03-13,131,REFUSE,stage,5
+1474,Jean Lévy de la Moreno,Le Goff,Stage,2026-04-08,67,VALIDE,stage,5
+1475,Alphonse Perrin,Durand,Rien,2025-06-13,61,REFUSE,rien,4
+1476,Matthieu Pineau,Gilbert S.A.,Stage,2026-01-18,175,REFUSE,stage,5
+1477,Victor Hernandez,Paris Morin et Fils,Non renseigné,2025-09-12,58,VALIDE,non renseigné,13
+1478,Augustin-Julien Chartier,Roux Delaunay et Fils,Marketing digital,2025-08-22,153,VALIDE,marketing digital,17
+1479,Marcel Bègue-Robin,Martin S.A.,Optimisation de la base de données MySQL,2025-10-28,117,EN_ATTENTE,optimisation de la base de données mysql,40
+1480,Christophe Allain,Paul Bazin S.A.R.L.,Analyse de données avec Python,2025-04-29,159,EN_ATTENTE,analyse de données avec python,30
+1481,Jean Mathieu,Lemonnier,Support technique,2025-06-16,57,VALIDE,support technique,17
+1482,Arnaude Rolland,Blanc,Rien,2026-02-03,81,REFUSE,rien,4
+1483,Bernard Bouvier,Ribeiro,Rien,2025-06-18,104,EN_ATTENTE,rien,4
+1484,Christiane Clerc,Muller Laporte S.A.S.,Mise en place d'un pipeline CI/CD,2025-04-29,164,REFUSE,mise en place dun pipeline cicd,31
+1485,Danielle Besnard Le Mace,Techer Bouvet S.A.,Mise en place d'un pipeline CI/CD,2026-04-18,-10,EN_ATTENTE,mise en place dun pipeline cicd,31
+1486,Simone Carpentier,Roussel S.A.,Optimisation de la base de données MySQL,2026-02-12,145,EN_ATTENTE,optimisation de la base de données mysql,40
+1487,Théodore Chauveau,Marty,Rien,2025-10-09,36,REFUSE,rien,4
+1488,Christine Hoarau,Imbert,Stage,2025-05-28,53,EN_ATTENTE,stage,5
+1489,Robert Brunel-Brunel,Merle,Rien,2026-04-26,33,EN_ATTENTE,rien,4
+1490,Vincent Hernandez,Paul Seguin S.A.S.,Support technique,2025-07-08,146,VALIDE,support technique,17
+1491,Lucie Imbert,Dupuis S.A.R.L.,Marketing digital,2025-09-22,96,EN_ATTENTE,marketing digital,17
+1492,Georges Didier,Evrard SA,Optimisation de la base de données MySQL,2025-09-13,139,REFUSE,optimisation de la base de données mysql,40
+1493,Christelle Chevallier,Poulain,Rien,2025-11-24,45,VALIDE,rien,4
+1494,Noël Pires,Durand S.A.S.,Analyse de données avec Python,2025-05-22,130,REFUSE,analyse de données avec python,30
+1495,Gilles Fabre,Lopez S.A.R.L.,Rien,2025-11-08,137,VALIDE,rien,4
+1496,Thomas Mendès du Briand,Perez,Marketing digital,2025-12-30,107,VALIDE,marketing digital,17
+1497,Colette Lopes-Perez,Chevalier,Mise en place d'un pipeline CI/CD,2025-11-10,117,REFUSE,mise en place dun pipeline cicd,31
+1498,Denis Le Michaud,Ruiz et Fils,Support technique,2025-10-12,97,EN_ATTENTE,support technique,17
+1499,Antoine Moulin-Fernandez,Ferreira,Marketing digital,2025-10-19,118,VALIDE,marketing digital,17
+1500,Andrée Ruiz de la Mathieu,Neveu S.A.,Support technique,2026-01-23,51,EN_ATTENTE,support technique,17
+1501,Édouard Mahe,Barbe,Développement d'une application web en React,2025-11-12,150,REFUSE,développement dune application web en react,43
+1502,Émile-Julien Marchand,Peron,Non renseigné,2026-04-05,124,EN_ATTENTE,non renseigné,13
+1503,Alexandre Daniel,Maillard,Mise en place d'un pipeline CI/CD,2025-11-15,111,EN_ATTENTE,mise en place dun pipeline cicd,31
+1504,Gilles Mendès,Mahe S.A.R.L.,Stage,2025-11-10,138,EN_ATTENTE,stage,5
+1505,Andrée Didier,Tessier Barbier SARL,Optimisation de la base de données MySQL,2026-02-20,31,VALIDE,optimisation de la base de données mysql,40
+1506,Sébastien Parent,Dumas et Fils,Support technique,2025-11-09,166,REFUSE,support technique,17
+1507,Alphonse Richard,Lambert Georges SARL,Optimisation de la base de données MySQL,2025-09-21,110,EN_ATTENTE,optimisation de la base de données mysql,40
+1508,Emmanuel Da Silva,Hubert,Développement d'une application web en React,2025-08-28,86,VALIDE,développement dune application web en react,43
+1509,Marc Fouquet-Julien,Garnier,Marketing digital,2025-12-03,74,VALIDE,marketing digital,17
+1510,Célina Gaudin,Colin S.A.,Support technique,2026-03-04,85,EN_ATTENTE,support technique,17
+1511,Amélie du Muller,Carre,Non renseigné,2026-02-20,179,REFUSE,non renseigné,13
+1512,Isaac Fernandez du Petit,Bourgeois,Non renseigné,2025-08-17,174,VALIDE,non renseigné,13
+1513,Madeleine-Jacqueline Barthelemy,Maury,Analyse de données avec Python,2025-11-03,102,REFUSE,analyse de données avec python,30
+1514,Richard de la Fernandes,Lejeune SA,Rien,2025-07-25,35,EN_ATTENTE,rien,4
+1515,Marie Bousquet-Lemonnier,Daniel SA,Mise en place d'un pipeline CI/CD,2026-02-14,94,EN_ATTENTE,mise en place dun pipeline cicd,31
+1516,Manon Duval,Laporte Gomez S.A.R.L.,Optimisation de la base de données MySQL,2025-11-03,72,EN_ATTENTE,optimisation de la base de données mysql,40
+1517,David Mendès,Morin,Stage,2025-05-13,114,EN_ATTENTE,stage,5
+1518,Raymond Pasquier-Bonnin,Albert,Optimisation de la base de données MySQL,2026-02-10,98,REFUSE,optimisation de la base de données mysql,40
+1519,Stéphane Gauthier,Diaz Carlier SA,Rien,2025-12-11,76,VALIDE,rien,4
+1520,Anne-Renée Dupré,Gomez Klein SARL,Support technique,2026-03-22,94,EN_ATTENTE,support technique,17
+1521,Nathalie Bonnin,Prévost,Analyse de données avec Python,2025-10-18,147,EN_ATTENTE,analyse de données avec python,30
+1522,Gabriel-Auguste Renaud,Valette Pires S.A.S.,Marketing digital,2025-06-07,102,REFUSE,marketing digital,17
+1523,Bernard Gaillard,Turpin,Analyse de données avec Python,2025-08-25,93,REFUSE,analyse de données avec python,30
+1524,Célina Regnier,Pires,Optimisation de la base de données MySQL,2025-07-15,177,EN_ATTENTE,optimisation de la base de données mysql,40
+1525,Manon Barthelemy,Mathieu,Stage,2025-05-31,46,EN_ATTENTE,stage,5
+1526,Zacharie Bailly,Fabre SARL,Analyse de données avec Python,2025-06-22,128,VALIDE,analyse de données avec python,30
+1527,Gérard Hamon,Blanchet,Rien,2025-05-15,91,EN_ATTENTE,rien,4
+1528,Gilles Roger de Lebon,Berthelot,Marketing digital,2026-02-10,156,VALIDE,marketing digital,17
+1529,Jeanne Gauthier-Pinto,Joly SA,Développement d'une application web en React,2025-04-30,128,VALIDE,développement dune application web en react,43
+1530,Frédéric Dumont,Maréchal Guichard et Fils,Marketing digital,2025-12-26,175,REFUSE,marketing digital,17
+1531,Stéphane Coste,Sanchez,Rien,2025-05-04,82,VALIDE,rien,4
+1532,Eugène Imbert,Rodriguez,Marketing digital,2025-05-31,91,EN_ATTENTE,marketing digital,17
+1533,Chantal Dupont,Girard,Analyse de données avec Python,2025-06-30,159,EN_ATTENTE,analyse de données avec python,30
+1534,Philippine-Nicole Mahe,Weber et Fils,Non renseigné,2025-10-08,177,EN_ATTENTE,non renseigné,13
+1535,Joseph Benoit,Paris Guyot S.A.R.L.,Marketing digital,2026-04-04,52,EN_ATTENTE,marketing digital,17
+1536,Alfred Bonneau,Jourdan Collet S.A.R.L.,Support technique,2025-10-03,74,VALIDE,support technique,17
+1537,Valentine Bonnet-Fernandez,Jacob,Rien,2025-06-18,112,VALIDE,rien,4
+1538,Émilie Weiss,Lombard Devaux SA,Stage,2025-09-21,63,EN_ATTENTE,stage,5
+1539,Valentine Devaux,Barre,Marketing digital,2026-04-15,163,VALIDE,marketing digital,17
+1540,Camille-Margot Chevallier,Arnaud,Stage,2025-05-06,-10,VALIDE,stage,5
+1541,Geneviève Martinez,Boyer,Non renseigné,2026-03-06,137,REFUSE,non renseigné,13
+1542,Martine Gosselin,Leroux Roussel S.A.,Optimisation de la base de données MySQL,2026-01-06,125,EN_ATTENTE,optimisation de la base de données mysql,40
+1543,Grégoire Joubert-Gallet,Salmon S.A.,Analyse de données avec Python,2025-12-05,97,REFUSE,analyse de données avec python,30
+1544,Marthe Giraud,Gomez Allain SARL,Support technique,2026-03-05,101,EN_ATTENTE,support technique,17
+1545,Alix Fischer,Duhamel,Stage,2025-11-30,141,EN_ATTENTE,stage,5
+1546,Roland Roche,Allard,Stage,2025-08-24,57,REFUSE,stage,5
+1547,Patrick Morel,Lefèvre S.A.,Optimisation de la base de données MySQL,2025-12-15,163,VALIDE,optimisation de la base de données mysql,40
+1548,Alain Laine-Martel,Rémy S.A.S.,Analyse de données avec Python,2025-07-13,51,VALIDE,analyse de données avec python,30
+1549,Jean Wagner,Breton Lopez SA,Support technique,2025-06-22,111,EN_ATTENTE,support technique,17
+1550,Claire-Cécile Laine,Legrand,Marketing digital,2025-09-18,45,EN_ATTENTE,marketing digital,17
+1551,Capucine Marques,Breton,Stage,2025-06-17,128,REFUSE,stage,5
+1552,Martin Riou,Delahaye,Stage,2025-08-27,39,EN_ATTENTE,stage,5
+1553,Roger Lemonnier,Hubert,Support technique,2026-01-09,67,EN_ATTENTE,support technique,17
+1554,Diane-Michelle Le Gall,Rodriguez,Rien,2025-07-04,160,REFUSE,rien,4
+1555,Sébastien Michaud,Vidal S.A.S.,Analyse de données avec Python,2025-08-27,54,EN_ATTENTE,analyse de données avec python,30
+1556,Geneviève Riou de Mahe,Rémy Vallet SA,Marketing digital,2025-07-27,48,REFUSE,marketing digital,17
+1557,Margaud Brun,Neveu et Fils,Optimisation de la base de données MySQL,2025-12-30,68,VALIDE,optimisation de la base de données mysql,40
+1558,Sophie Dubois,Lacroix,Rien,2025-07-31,113,REFUSE,rien,4
+1559,Jérôme Boucher,Fouquet SA,Optimisation de la base de données MySQL,2025-05-14,124,REFUSE,optimisation de la base de données mysql,40
+1560,Sabine Peron,Brun,Rien,2026-04-04,34,VALIDE,rien,4
+1561,Virginie Hoareau,Morvan,Non renseigné,2025-09-18,36,VALIDE,non renseigné,13
+1562,Olivier Verdier,Goncalves Sauvage SA,Développement d'une application web en React,2026-03-02,147,EN_ATTENTE,développement dune application web en react,43
+1563,William Lefebvre,Bertin,Non renseigné,2025-06-05,128,REFUSE,non renseigné,13
+1564,Jean Picard,Renard,Support technique,2026-02-04,175,REFUSE,support technique,17
+1565,Robert Morin,Valentin,Rien,2025-12-20,162,VALIDE,rien,4
+1566,Alix Perret,Seguin Gay S.A.,Rien,2025-05-16,31,VALIDE,rien,4
+1567,Jacques Leclerc,Lejeune Grenier S.A.S.,Mise en place d'un pipeline CI/CD,2026-01-31,178,VALIDE,mise en place dun pipeline cicd,31
+1568,Julie Peltier-Carre,Gomez,Rien,2025-06-02,101,EN_ATTENTE,rien,4
+1569,Louis Masse,Brunet,Mise en place d'un pipeline CI/CD,2025-05-17,82,REFUSE,mise en place dun pipeline cicd,31
+1570,Adélaïde Launay,Cousin et Fils,Optimisation de la base de données MySQL,2025-12-24,132,REFUSE,optimisation de la base de données mysql,40
+1571,Valentine Bourgeois de Michel,Picard Diaz SARL,Rien,2025-05-27,119,VALIDE,rien,4
+1572,Céline Le Gall,Georges,Support technique,2025-11-01,89,EN_ATTENTE,support technique,17
+1573,Benjamin-Tristan Devaux,Gonzalez,Non renseigné,2025-09-17,50,EN_ATTENTE,non renseigné,13
+1574,Michèle Lemoine,Bertrand,Stage,2025-08-06,110,EN_ATTENTE,stage,5
+1575,Suzanne Charles,Royer Thibault SA,Analyse de données avec Python,2025-06-23,135,REFUSE,analyse de données avec python,30
+1576,Augustin Laroche,Allard,Analyse de données avec Python,2025-10-03,31,VALIDE,analyse de données avec python,30
+1577,Henriette-Anne Chevallier,Regnier,Stage,2026-01-17,115,REFUSE,stage,5
+1578,Inès Ollivier,Chevalier,Non renseigné,2025-09-26,167,VALIDE,non renseigné,13
+1579,Philippe Masse,Mathieu Boulay S.A.R.L.,Mise en place d'un pipeline CI/CD,2025-07-02,150,REFUSE,mise en place dun pipeline cicd,31
+1580,Franck Olivier,Dupont Briand SA,Stage,2026-01-16,45,VALIDE,stage,5
+1581,Émilie Techer,Valentin Poirier SARL,Stage,2026-04-14,-10,REFUSE,stage,5
+1582,Benjamin Chevallier,Courtois,Non renseigné,2025-08-30,103,REFUSE,non renseigné,13
+1583,Raymond-Michel Richard,Marie,Marketing digital,2025-10-03,63,VALIDE,marketing digital,17
+1584,David Duhamel,Gautier S.A.S.,Mise en place d'un pipeline CI/CD,2026-02-22,126,EN_ATTENTE,mise en place dun pipeline cicd,31
+1585,Guy Regnier,Bouchet,Marketing digital,2025-08-06,166,EN_ATTENTE,marketing digital,17
+1586,Véronique Masse,Morel,Optimisation de la base de données MySQL,2025-07-01,156,VALIDE,optimisation de la base de données mysql,40
+1587,Luc-David Maurice,Morel,Analyse de données avec Python,2025-09-26,100,EN_ATTENTE,analyse de données avec python,30
+1588,Inès Girard,Royer,Développement d'une application web en React,2026-04-09,75,VALIDE,développement dune application web en react,43
+1589,Aimée Marques,Langlois,Stage,2025-08-12,112,EN_ATTENTE,stage,5
+1590,Capucine Dumas,Ribeiro Bernier S.A.R.L.,Rien,2026-02-20,30,VALIDE,rien,4
+1591,Juliette Chauveau,Texier,Support technique,2026-01-01,69,VALIDE,support technique,17
+1592,Étienne Pichon,Cordier Traore S.A.R.L.,Support technique,2026-02-14,159,EN_ATTENTE,support technique,17
+1593,Michelle de Buisson,François Langlois et Fils,Développement d'une application web en React,2025-11-08,170,VALIDE,développement dune application web en react,43
+1594,Christiane Valette,Giraud S.A.,Rien,2026-03-31,55,REFUSE,rien,4
+1595,Antoine de la David,Girard,Support technique,2026-04-17,54,EN_ATTENTE,support technique,17
+1596,Élodie Paris,Barthelemy,Support technique,2025-11-08,-10,EN_ATTENTE,support technique,17
+1597,Chantal Bazin,Guillot SARL,Analyse de données avec Python,2025-11-01,64,REFUSE,analyse de données avec python,30
+1598,Sophie Schmitt du Coste,Barre,Optimisation de la base de données MySQL,2025-06-28,62,EN_ATTENTE,optimisation de la base de données mysql,40
+1599,Benjamin-Guy Leroy,Girard,Analyse de données avec Python,2025-06-28,167,EN_ATTENTE,analyse de données avec python,30
+1600,Frédérique-Geneviève Jourdan,Labbé Leclerc SARL,Marketing digital,2026-01-04,78,VALIDE,marketing digital,17
+1601,Aimée Valette,Reynaud S.A.,Stage,2026-01-02,157,EN_ATTENTE,stage,5
+1602,Théophile Petit,Fleury Raynaud SARL,Développement d'une application web en React,2026-01-27,104,REFUSE,développement dune application web en react,43
+1603,Marcel-Laurent Lévêque,Fleury,Analyse de données avec Python,2025-07-19,123,REFUSE,analyse de données avec python,30
+1604,Madeleine Labbé,Mary,Non renseigné,2025-06-04,132,REFUSE,non renseigné,13
+1605,Pierre Dupré,Guilbert,Rien,2026-01-02,119,VALIDE,rien,4
+1606,Lorraine Léger de Leduc,Marques SARL,Support technique,2025-12-30,47,REFUSE,support technique,17
+1607,Laure Bertin,Roche,Analyse de données avec Python,2025-06-23,180,REFUSE,analyse de données avec python,30
+1608,Isabelle de Brunel,Peltier,Marketing digital,2025-08-28,106,REFUSE,marketing digital,17
+1609,Alexandre Bègue,Collet,Développement d'une application web en React,2025-08-04,94,VALIDE,développement dune application web en react,43
+1610,Océane Chevallier,Guillon et Fils,Optimisation de la base de données MySQL,2025-12-04,125,EN_ATTENTE,optimisation de la base de données mysql,40
+1611,Jean de la Torres,Leconte,Rien,2025-09-12,37,EN_ATTENTE,rien,4
+1612,Lucy de la Descamps,Cousin Pereira S.A.R.L.,Analyse de données avec Python,2025-06-14,124,EN_ATTENTE,analyse de données avec python,30
+1613,Roger-Éric Bazin,Bègue,Mise en place d'un pipeline CI/CD,2025-05-30,177,VALIDE,mise en place dun pipeline cicd,31
+1614,Joseph Hubert-Vallet,De Oliveira,Optimisation de la base de données MySQL,2026-02-26,141,REFUSE,optimisation de la base de données mysql,40
+1615,Michelle Bertin,Barthelemy,Support technique,2026-03-22,139,VALIDE,support technique,17
+1616,Noël Vincent,Georges S.A.,Mise en place d'un pipeline CI/CD,2025-11-06,120,VALIDE,mise en place dun pipeline cicd,31
+1617,Zacharie Weber,Pasquier,Non renseigné,2025-05-16,154,REFUSE,non renseigné,13
+1618,Daniel Bourgeois,Lejeune,Mise en place d'un pipeline CI/CD,2025-12-03,-10,REFUSE,mise en place dun pipeline cicd,31
+1619,Claire Gomes,Merle Faure S.A.R.L.,Optimisation de la base de données MySQL,2025-09-02,43,EN_ATTENTE,optimisation de la base de données mysql,40
+1620,Hugues Couturier,Thomas S.A.R.L.,Support technique,2025-08-10,145,EN_ATTENTE,support technique,17
+1621,Émile de la Camus,Dumont S.A.S.,Non renseigné,2025-10-11,166,EN_ATTENTE,non renseigné,13
+1622,Océane Gilbert,Jacob,Support technique,2025-04-27,65,VALIDE,support technique,17
+1623,René Bourgeois,Garcia,Support technique,2026-04-07,38,VALIDE,support technique,17
+1624,Élisabeth Moreau,Toussaint et Fils,Rien,2025-07-31,153,REFUSE,rien,4
+1625,Jérôme Langlois-Dumont,Jacob S.A.S.,Optimisation de la base de données MySQL,2025-12-10,41,VALIDE,optimisation de la base de données mysql,40
+1626,Émile François de Léger,Pineau,Support technique,2026-02-02,99,REFUSE,support technique,17
+1627,Maggie du Torres,Le Goff Camus SARL,Mise en place d'un pipeline CI/CD,2026-02-11,129,REFUSE,mise en place dun pipeline cicd,31
+1628,Émile du Moreau,Hubert Petitjean S.A.,Développement d'une application web en React,2025-07-17,158,REFUSE,développement dune application web en react,43
+1629,Théodore Bodin,Denis Poulain et Fils,Stage,2026-01-03,74,EN_ATTENTE,stage,5
+1630,Laurent Riou,Pires,Rien,2025-11-19,155,EN_ATTENTE,rien,4
+1631,Anaïs Valentin de Peltier,Guibert SA,Non renseigné,2025-05-14,161,EN_ATTENTE,non renseigné,13
+1632,Marc Hebert,Denis,Analyse de données avec Python,2025-11-24,107,EN_ATTENTE,analyse de données avec python,30
+1633,Noël-Denis Leclerc,Hernandez S.A.R.L.,Non renseigné,2026-01-07,140,REFUSE,non renseigné,13
+1634,Vincent Dijoux,Loiseau,Rien,2025-12-17,77,VALIDE,rien,4
+1635,Marc Duval,Carre SA,Analyse de données avec Python,2026-02-24,166,EN_ATTENTE,analyse de données avec python,30
+1636,Paul Philippe,Merle Charles S.A.S.,Analyse de données avec Python,2025-07-13,101,VALIDE,analyse de données avec python,30
+1637,Odette Collet,Fournier Lévy S.A.R.L.,Non renseigné,2026-04-14,177,EN_ATTENTE,non renseigné,13
+1638,Olivier Le Huet,Richard et Fils,Analyse de données avec Python,2025-05-30,71,VALIDE,analyse de données avec python,30
+1639,Sébastien Laroche,Gérard,Marketing digital,2025-05-30,167,EN_ATTENTE,marketing digital,17
+1640,Astrid de Boucher,Pineau Collet SARL,Analyse de données avec Python,2025-10-23,39,EN_ATTENTE,analyse de données avec python,30
+1641,Benoît Roger,Charpentier SARL,Mise en place d'un pipeline CI/CD,2026-03-03,42,EN_ATTENTE,mise en place dun pipeline cicd,31
+1642,Pénélope Rousset,Gauthier SA,Optimisation de la base de données MySQL,2025-04-29,161,EN_ATTENTE,optimisation de la base de données mysql,40
+1643,Vincent Jourdan,Boulanger Pelletier S.A.R.L.,Mise en place d'un pipeline CI/CD,2025-12-23,169,REFUSE,mise en place dun pipeline cicd,31
+1644,Benjamin-Julien Le Goff,Noël Maréchal S.A.R.L.,Non renseigné,2025-10-20,144,REFUSE,non renseigné,13
+1645,Léon-Olivier De Oliveira,Marie Payet et Fils,Mise en place d'un pipeline CI/CD,2026-02-02,136,REFUSE,mise en place dun pipeline cicd,31
+1646,Édouard Duval,Maury,Analyse de données avec Python,2025-10-30,71,VALIDE,analyse de données avec python,30
+1647,Sabine-Édith Bourdon,Merle,Non renseigné,2025-09-12,114,VALIDE,non renseigné,13
+1648,Alix Pottier de la Guillet,Marie,Rien,2026-04-05,86,REFUSE,rien,4
+1649,Sabine Lambert,Bertin et Fils,Stage,2025-08-26,138,VALIDE,stage,5
+1650,Yves Hardy,Laroche Maillot S.A.S.,Rien,2025-11-15,70,REFUSE,rien,4
+1651,Brigitte Lesage de la Leduc,Dupré,Support technique,2026-01-13,44,EN_ATTENTE,support technique,17
+1652,Clémence Pascal,Dubois et Fils,Développement d'une application web en React,2026-04-23,35,REFUSE,développement dune application web en react,43
+1653,Philippe Lelièvre,Gaillard,Rien,2025-05-25,90,VALIDE,rien,4
+1654,Margot Guillot,Lopes,Développement d'une application web en React,2025-05-15,32,VALIDE,développement dune application web en react,43
+1655,Hélène du Antoine,Chevalier Jacques S.A.R.L.,Support technique,2026-03-03,68,VALIDE,support technique,17
+1656,Sophie-Aurore Didier,Gomes,Rien,2025-06-11,87,REFUSE,rien,4
+1657,Agnès Henry,Pasquier,Rien,2025-05-09,105,REFUSE,rien,4
+1658,Adélaïde Robin-Texier,Grégoire,Marketing digital,2025-11-30,89,VALIDE,marketing digital,17
+1659,Victor du Leblanc,Vincent,Stage,2026-03-09,51,EN_ATTENTE,stage,5
+1660,Michel Rémy-Vaillant,Auger,Optimisation de la base de données MySQL,2026-01-06,97,REFUSE,optimisation de la base de données mysql,40
+1661,Stéphanie Noël,Thierry et Fils,Stage,2025-07-21,94,VALIDE,stage,5
+1662,Jean Monnier,Lévy,Marketing digital,2025-11-14,103,REFUSE,marketing digital,17
+1663,Catherine Lambert,Teixeira Joly et Fils,Optimisation de la base de données MySQL,2026-02-08,144,VALIDE,optimisation de la base de données mysql,40
+1664,Catherine Adam,Roche Mathieu S.A.R.L.,Rien,2025-07-18,70,REFUSE,rien,4
+1665,Élisabeth Auger,Nicolas,Non renseigné,2026-02-14,68,EN_ATTENTE,non renseigné,13
+1666,Amélie Couturier,Leleu S.A.R.L.,Non renseigné,2025-10-20,169,VALIDE,non renseigné,13
+1667,Claude-Christiane Didier,Laporte et Fils,Analyse de données avec Python,2025-05-14,33,EN_ATTENTE,analyse de données avec python,30
+1668,Philippine Mary-Guillet,Jacquot Delorme S.A.,Mise en place d'un pipeline CI/CD,2026-02-03,67,VALIDE,mise en place dun pipeline cicd,31
+1669,Bernard Chevallier,Bodin,Stage,2026-04-03,158,EN_ATTENTE,stage,5
+1670,Paulette Raynaud,Paris Chauvin SARL,Mise en place d'un pipeline CI/CD,2025-08-18,130,EN_ATTENTE,mise en place dun pipeline cicd,31
+1671,Christiane Dos Santos,Marion,Rien,2026-01-22,174,REFUSE,rien,4
+1672,Lucy Le Mendès,Bourgeois Lacroix S.A.S.,Stage,2026-01-28,44,EN_ATTENTE,stage,5
+1673,Zacharie Barre de la Lacombe,Gaudin Allard et Fils,Marketing digital,2025-12-29,147,VALIDE,marketing digital,17
+1674,Céline Samson,Guilbert,Support technique,2025-10-29,180,EN_ATTENTE,support technique,17
+1675,Patricia-Louise Briand,Barbe SA,Stage,2025-05-05,112,REFUSE,stage,5
+1676,Claudine Vincent,Bourgeois SARL,Marketing digital,2026-02-11,154,VALIDE,marketing digital,17
+1677,Guy Normand,Rodrigues,Rien,2026-03-17,56,VALIDE,rien,4
+1678,William Martins,Pelletier S.A.R.L.,Rien,2025-06-04,98,EN_ATTENTE,rien,4
+1679,Hélène Bernier du Gomez,Jacquot,Marketing digital,2026-01-09,174,REFUSE,marketing digital,17
+1680,Laurent Chevallier,Pottier,Non renseigné,2025-08-25,82,VALIDE,non renseigné,13
+1681,Anastasie Richard-Bernier,Renaud,Mise en place d'un pipeline CI/CD,2025-12-23,60,VALIDE,mise en place dun pipeline cicd,31
+1682,Hélène Couturier,Faivre,Non renseigné,2025-12-10,103,REFUSE,non renseigné,13
+1683,Élodie Diallo-Pages,Cousin Pons S.A.,Développement d'une application web en React,2026-01-16,82,REFUSE,développement dune application web en react,43
+1684,Éric Giraud,Hoareau SA,Optimisation de la base de données MySQL,2025-10-09,126,EN_ATTENTE,optimisation de la base de données mysql,40
+1685,Roger-Gilles Dumont,Mary Adam SA,Non renseigné,2025-09-01,61,REFUSE,non renseigné,13
+1686,Colette Fournier,Breton Godard SA,Développement d'une application web en React,2026-02-20,132,EN_ATTENTE,développement dune application web en react,43
+1687,Madeleine Marin Le Legrand,Laine,Mise en place d'un pipeline CI/CD,2025-07-20,143,EN_ATTENTE,mise en place dun pipeline cicd,31
+1688,Raymond Mercier,Legros Devaux S.A.S.,Rien,2025-09-29,95,REFUSE,rien,4
+1689,Jérôme Louis,Dupré Rémy SARL,Optimisation de la base de données MySQL,2025-09-13,37,EN_ATTENTE,optimisation de la base de données mysql,40
+1690,Franck Chrétien du Guilbert,Noël et Fils,Marketing digital,2025-09-07,120,VALIDE,marketing digital,17
+1691,Isabelle Clerc,Fournier Normand SARL,Non renseigné,2025-09-21,92,REFUSE,non renseigné,13
+1692,Léon Boucher,Laurent,Support technique,2026-04-14,154,REFUSE,support technique,17
+1693,Michelle du Coulon,Collet et Fils,Marketing digital,2025-07-09,100,EN_ATTENTE,marketing digital,17
+1694,Aurélie Pereira,Leleu Tanguy S.A.S.,Non renseigné,2025-04-28,92,EN_ATTENTE,non renseigné,13
+1695,François Leconte,Pottier Lamy SA,Marketing digital,2025-07-14,173,VALIDE,marketing digital,17
+1696,Renée Jourdan-Guérin,Laurent Jacques et Fils,Stage,2025-09-01,77,REFUSE,stage,5
+1697,Benjamin Legrand,Colin SARL,Développement d'une application web en React,2025-11-28,-10,REFUSE,développement dune application web en react,43
+1698,Sébastien Dumas,Cordier,Analyse de données avec Python,2025-09-23,125,VALIDE,analyse de données avec python,30
+1699,Océane Lesage,Durand,Analyse de données avec Python,2025-09-24,57,EN_ATTENTE,analyse de données avec python,30

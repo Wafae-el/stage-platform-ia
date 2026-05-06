@@ -1,0 +1,6 @@
+services:
+  test-api:
+    build: ./api
+    environment:
+      - REDIS_HOST=redis
+    command: pytest tests/

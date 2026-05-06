@@ -1,0 +1,2 @@
+Ceci est un document de test pour la validation du pipeline RAG de Wafae.
+L'ESITH propose des formations de haut niveau.
