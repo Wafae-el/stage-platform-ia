@@ -118,3 +118,4 @@ Créez un fichier `.env` à la racine :
 - `REDIS_HOST` : Adresse de votre instance Redis Stack.
 - `REDIS_PASSWORD` : Mot de passe Redis Cloud.
 
+"# stage-platform-ia" 
